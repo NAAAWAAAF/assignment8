@@ -1,0 +1,19 @@
+{
+  "name": "assignmnet8",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+  "start:dev": "node --watch main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.1.1",
+    "mysql2": "^3.20.0",
+    "sequelize": "^6.37.8"
+  }
+}
